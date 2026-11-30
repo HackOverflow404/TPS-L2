@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>TPS-L2 · Connecting…</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0c;color:#f4f4f5;
+font:16px/1.5 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:24px;box-sizing:border-box}
+main{max-width:380px;text-align:center}.logo{font-weight:800;letter-spacing:.08em;color:#1db954;font-size:13px}
+h1{font-size:26px;margin:8px 0}p{color:#9a9aa3}a.btn{display:block;margin-top:20px;padding:14px;border-radius:999px;
+background:#1db954;color:#04130a;font-weight:700;text-decoration:none}
+</style></head><body><main>
+<div class="logo">TPS-L2</div><h1 id="t">Almost there…</h1><p id="m">Handing your login to the device on your Wi-Fi.</p>
+<a class="btn" id="go" style="display:none">Finish setup</a>
+</main><script>
+// Spotify only redirects to https:// pages, so this static page hands the
+// authorization code to the device on the local network. The code is useless
+// without the PKCE verifier, which never leaves the device.
+(function () {
+  var q = new URLSearchParams(location.search);
+  var t = document.getElementById('t'), m = document.getElementById('m'), go = document.getElementById('go');
+  function fail(msg) { t.textContent = 'Something went wrong'; m.textContent = msg; }
+  var st;
+  try {
+    var s = (q.get('state') || '').replace(/-/g, '+').replace(/_/g, '/');
+    while (s.length % 4) s += '=';
+    st = JSON.parse(atob(s));
+  } catch (e) { return fail('This link is incomplete. Scan the code on the device again.'); }
+  var ip = String(st.ip || '');
+  // Only private LAN addresses, so this page can't be used as an open redirect.
+  var o = ip.split('.').map(Number);
+  var ok = o.length === 4 && o.every(function (n) { return n >= 0 && n <= 255 && Number.isInteger(n); }) &&
+    (o[0] === 10 || (o[0] === 172 && o[1] >= 16 && o[1] <= 31) || (o[0] === 192 && o[1] === 168));
+  if (!ok) return fail('Unexpected device address.');
+  var p = new URLSearchParams();
+  ['code', 'state', 'error'].forEach(function (k) { if (q.get(k)) p.set(k, q.get(k)); });
+  var url = 'http://' + ip + '/spotify/callback?' + p.toString();
+  go.href = url;
+  location.replace(url);
+  // If the browser blocks the jump to the local network, offer a tap instead.
+  setTimeout(function () {
+    m.textContent = 'Make sure this phone is on the same Wi-Fi as the device, then tap below.';
+    go.style.display = 'block';
+  }, 2500);
+})();
+</script></body></html>
