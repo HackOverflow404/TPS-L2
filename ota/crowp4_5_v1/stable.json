@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.0/tps-l2-crowp4_5_v1-1.0.0.bin",
+  "size": 2519152,
+  "sha256": "6bdbf8a4cf4ae183b2ce0842e7e1a13212714861a6bec8117b249324d2f10a55",
+  "sig": "MEUCIQCYo58TZmEoAFlG9QY9n4qSHO0bFskS5vrivo9dyZYY8AIgfHMEZMt7Sw2iYQ7IxBgqx6vZlTTAMqh+sQxcs3YVAGE=",
+  "min_version": "0.0.0",
+  "notes": [
+    "Clean full-bleed player with album-colour panel",
+    "Romanized Hindi titles and lyrics; more lyric sources",
+    "Fix: freeze and restart when skipping tracks"
+  ],
+  "config": {}
+}
