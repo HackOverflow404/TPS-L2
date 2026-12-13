@@ -1,6 +1,6 @@
 {
   "version": "1.0.2",
-  "url": "http://192.168.0.104:8977/fw.bin",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.2/tps-l2-crowp4_5_v1-1.0.2.bin",
   "size": 2698192,
   "sha256": "aa48c34d736573897ab9625b06549bcb4c77e818218dab8453bbd1cee29b0981",
   "sig": "MEUCIGqP6OpPEr8sSUJNft6mLoJPdX/GeCzOZ4XhFE6i1KJGAiEAgqXSUTn11IP7QGPHx7KSvgM7TbqDSx1IJHwkyNjfb8s=",
