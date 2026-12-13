@@ -1,0 +1,16 @@
+{
+  "version": "1.0.2",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.2/tps-l2-crowp4_5_v1-1.0.2.bin",
+  "size": 2698192,
+  "sha256": "aa48c34d736573897ab9625b06549bcb4c77e818218dab8453bbd1cee29b0981",
+  "sig": "MEUCIGqP6OpPEr8sSUJNft6mLoJPdX/GeCzOZ4XhFE6i1KJGAiEAgqXSUTn11IP7QGPHx7KSvgM7TbqDSx1IJHwkyNjfb8s=",
+  "min_version": "0.0.0",
+  "notes": [
+    "Pages follow your finger when you swipe",
+    "Smoother 60 fps page slides",
+    "Lyrics found for more songs",
+    "Fix: occasional restarts while loading lyrics",
+    "New songs detected faster"
+  ],
+  "config": {}
+}
