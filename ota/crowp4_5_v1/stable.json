@@ -1,17 +1,15 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.3/tps-l2-crowp4_5_v1-1.0.3.bin",
-  "size": 2769792,
-  "sha256": "56c1687718bfac3bdea14743de2b1890582b82a3c55a9eb9e120b98e120bd97d",
-  "sig": "MEUCIEhOAQ661gpx96rGTjsPzmJdQpztM7K/xvEr6LkqjcYDAiEA8m0AN/aM5Qb1Gqv/j9d8h5EyQEiQEAzAK+yN2ABRzFA=",
+  "version": "1.0.4",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.4/tps-l2-crowp4_5_v1-1.0.4.bin",
+  "size": 3095200,
+  "sha256": "2a88f711d5efa580d2b721ae4792eb29ecffd5bf78c033f038392de6eb1572d1",
+  "sig": "MEUCIQDDOB0VZox2nzTMIMFrjONyfLZHYbsNtOYglBFhEsaCFQIgYvd83iN/WpKLY7wLCMuW2rptyHegeAhlK79e7gL+s64=",
   "min_version": "0.0.0",
   "notes": [
-    "Knob: every click counts, even while music is playing",
-    "Fix: volume changed by 2 per knob click",
-    "AirPlay: iPhones find and connect to the panel more reliably",
-    "Album art and lyrics load faster",
-    "Fix: occasional restart while installing an update",
-    "Fix: temperature could show -0°"
+    "AirPlay: found reliably on networks that drop Bonjour multicast to phones",
+    "Lyrics: Genius added; romanized Punjabi, Tamil, Telugu, Bengali and other Indian scripts; romaji for Japanese; no more false 'Instrumental'",
+    "Text: symbols, stars, arrows and many emoji now render; full-width brackets and fancy letters shown cleanly; Korean and Japanese kana romanized",
+    "Settings: sun icon for brightness"
   ],
   "config": {}
 }
