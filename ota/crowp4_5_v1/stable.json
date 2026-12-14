@@ -1,13 +1,17 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.1/tps-l2-crowp4_5_v1-1.0.1.bin",
-  "size": 2537424,
-  "sha256": "7f1fc403e1361409a5da4b41af781ec1d7756dd9e4b363fa7d6007194d0d605d",
-  "sig": "MEUCIQDwSEzI2WudAs0wDSiB2hXAB8Ne6wcnFljNqjMlk2TS4gIgGXzZ94PqKsrDT31XtkLpi74KMnVbY7RLBAOOge3e7ws=",
+  "version": "1.0.3",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.3/tps-l2-crowp4_5_v1-1.0.3.bin",
+  "size": 2769792,
+  "sha256": "56c1687718bfac3bdea14743de2b1890582b82a3c55a9eb9e120b98e120bd97d",
+  "sig": "MEUCIEhOAQ661gpx96rGTjsPzmJdQpztM7K/xvEr6LkqjcYDAiEA8m0AN/aM5Qb1Gqv/j9d8h5EyQEiQEAzAK+yN2ABRzFA=",
   "min_version": "0.0.0",
   "notes": [
-    "Fix: panel froze and restarted when skipping tracks quickly",
-    "Play button icon centred"
+    "Knob: every click counts, even while music is playing",
+    "Fix: volume changed by 2 per knob click",
+    "AirPlay: iPhones find and connect to the panel more reliably",
+    "Album art and lyrics load faster",
+    "Fix: occasional restart while installing an update",
+    "Fix: temperature could show -0°"
   ],
   "config": {}
 }
