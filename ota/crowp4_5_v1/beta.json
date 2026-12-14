@@ -1,16 +1,17 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.2/tps-l2-crowp4_5_v1-1.0.2.bin",
-  "size": 2698192,
-  "sha256": "aa48c34d736573897ab9625b06549bcb4c77e818218dab8453bbd1cee29b0981",
-  "sig": "MEUCIGqP6OpPEr8sSUJNft6mLoJPdX/GeCzOZ4XhFE6i1KJGAiEAgqXSUTn11IP7QGPHx7KSvgM7TbqDSx1IJHwkyNjfb8s=",
+  "version": "1.0.3",
+  "url": "https://github.com/HackOverflow404/TPS-L2/releases/download/crowp4_5_v1-v1.0.3/tps-l2-crowp4_5_v1-1.0.3.bin",
+  "size": 2769792,
+  "sha256": "56c1687718bfac3bdea14743de2b1890582b82a3c55a9eb9e120b98e120bd97d",
+  "sig": "MEUCIEhOAQ661gpx96rGTjsPzmJdQpztM7K/xvEr6LkqjcYDAiEA8m0AN/aM5Qb1Gqv/j9d8h5EyQEiQEAzAK+yN2ABRzFA=",
   "min_version": "0.0.0",
   "notes": [
-    "Pages follow your finger when you swipe",
-    "Smoother 60 fps page slides",
-    "Lyrics found for more songs",
-    "Fix: occasional restarts while loading lyrics",
-    "New songs detected faster"
+    "Knob: every click counts, even while music is playing",
+    "Fix: volume changed by 2 per knob click",
+    "AirPlay: iPhones find and connect to the panel more reliably",
+    "Album art and lyrics load faster",
+    "Fix: occasional restart while installing an update",
+    "Fix: temperature could show -0°"
   ],
   "config": {}
 }
