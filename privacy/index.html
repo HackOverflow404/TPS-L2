@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Calendar privacy policy · TPS-L2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121416;color:#c4c6c9;font:17px/1.65 system-ui,sans-serif}
+main{width:min(100% - 44px,680px);margin:auto;padding:32px 0 64px}h1,h2,strong{color:#faf9f5}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:-.04em;margin:46px 0 12px}
+h2{font-size:22px;line-height:1.2;margin:36px 0 12px}p{margin:12px 0}small{color:#a3a6ac}
+a{color:#ffaf86;text-underline-offset:4px}a:hover{color:white}nav a{font-weight:700;letter-spacing:.08em;text-decoration:none}
+footer{border-top:1px solid #34363a;margin-top:36px;padding-top:18px;font-size:15px}
+</style></head>
+<body><main>
+<nav><a href="../">← TPS-L2</a></nav>
+<h1>Calendar privacy policy</h1>
+<small>Effective December 16, 2026</small>
+<p>Connecting Google Calendar is optional. TPS-L2 uses your calendar to show what’s coming up on the clock. You can use music playback and the clock without connecting an account.</p>
+<h2>What the panel reads</h2>
+<p>Google’s read-only calendar permission allows access to calendars you can view. TPS-L2 checks your calendar list and requests upcoming events from selected, visible calendars. It reads calendar names and colors, event titles, locations, times, event types, cancellation status and attendance responses to build the agenda and skip declined or cancelled events. It cannot add, edit or delete your events.</p>
+<p>TPS-L2 requests your Google account identifier and email address to show which account is connected in settings.</p>
+<h2>How sign-in and storage work</h2>
+<p>You sign in with Google. The callback page on GitHub Pages receives a temporary authorization code and passes it to your panel over your local network. The panel holds the separate proof needed to redeem the code. A sign-in service exchanges the code and renews Google access over HTTPS. It processes tokens in transit without intentionally storing them or requesting calendar events. The panel retrieves events directly from Google over HTTPS.</p>
+<p>The panel saves the account label and refresh token in device storage until you remove the account or reset the device. It keeps the access token and agenda in memory. The agenda normally refreshes every 15 minutes. If a request fails, the previous agenda can remain visible until a successful refresh or restart.</p>
+<h2>Who can see the data</h2>
+<p>Anyone near the display can see the agenda. People or devices on the same network may access the panel’s local HTTP settings, including the account label and calendar status. Use a trusted network. Website and sign-in hosting providers may process network request details to operate their services.</p>
+<p>TPS-L2 does not sell Google data or use it for advertising or model training. Its use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>How to disconnect</h2>
+<p>In the panel’s <strong>Calendar</strong> settings, select <strong>Remove</strong> next to Google Calendar. This clears the saved sign-in and requests that Google revoke access. The calendar drops out of the agenda on refresh. You can also revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Remove the account on the panel as well to clear its stored credentials.</p>
+<footer>For questions about your information, contact the TPS-L2 developer using the support email on the Google consent screen.</footer>
+</main></body></html>

@@ -1,4 +1,39 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TPS-L2</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0c;color:#f4f4f5;
-font:16px/1.5 system-ui,sans-serif}p{color:#9a9aa3}</style></head>
-<body><main style="text-align:center"><h1>TPS-L2</h1><p>Nothing to see here: this site serves the device's login hand-off and updates.</p></main></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>TPS-L2 · Music and calendar display</title>
+<meta name="description" content="TPS-L2 is a Wi-Fi speaker and tabletop display for music, lyrics and an optional read-only Google Calendar agenda.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121416;color:#f9f7ef;font:17px/1.6 system-ui,sans-serif}
+main{width:min(100% - 44px,990px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:28px 0;gap:20px}
+header{letter-spacing:.1em;font-weight:750}header:before{content:"";height:11px;width:11px;background:#ff9263;border-radius:50%;margin-right:-8px}header span{margin-right:auto}
+section{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:54px 0}
+h1{font-size:clamp(39px,5vw,65px);line-height:1.05;letter-spacing:-.047em;margin:0 0 24px;text-wrap:balance}
+p{color:#c4c6c9;margin:16px 0}strong{color:#faf9f5}a{color:#ffaf86;text-underline-offset:5px}a:hover{color:white}
+figure{position:relative;margin:0;aspect-ratio:5/3;border-radius:6% / 10%;background:#08090b;border:1px solid #48484a;box-shadow:0 24px 55px #0009,inset 0 0 0 4px #1b1c20;padding:9%;display:grid;align-content:center;container-type:inline-size}
+time{font-size:26cqw;line-height:1;letter-spacing:-.07em;font-weight:600}
+figcaption{font-size:4.7cqw;color:#c1c4c7;margin:3cqw 0 6cqw}
+article{font-size:4.7cqw;border-left:3px solid #ff9263;padding-left:4cqw}article span{color:#ffaf86;margin-right:3cqw}
+footer{border-top:1px solid #34363a;font-size:14px;flex-wrap:wrap;color:#a3a6ac}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:30px;padding:25px 0 45px}figure{width:min(100%,440px);justify-self:center}footer{gap:12px}}
+</style></head>
+<body><main>
+<header><span>TPS-L2</span></header>
+<section>
+<div>
+<h1>Music and your day at a glance.</h1>
+<p>TPS-L2 is a tabletop speaker and display. Play music over AirPlay, control Spotify and follow the lyrics as you listen.</p>
+<p>Connect Google Calendar to show today’s and tomorrow’s events on the clock. Access is optional and read-only.</p>
+<p>To connect, open <strong>Calendar</strong> in the panel’s settings on your phone and choose <strong>Connect Google Calendar</strong> when available. You can remove the connection there at any time.</p>
+</div>
+<figure aria-label="Example of the clock and agenda on TPS-L2">
+<time datetime="08:24">8:24</time>
+<figcaption>Sunday, June 14</figcaption>
+<article><span>10:30 AM</span> Brunch at the park</article>
+</figure>
+</section>
+<footer><span>TPS-L2</span><a href="./privacy/">Calendar privacy policy</a></footer>
+</main></body></html>
